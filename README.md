@@ -70,6 +70,10 @@ Full API documentation: **[ipbot.com/docs](https://ipbot.com/docs)**
 - [Rate Limits](https://ipbot.com/docs/rate-limits) - Fair-use guidelines
 - [Risk Scoring](https://ipbot.com/docs/ip-reputation-api) - How risk is calculated
 
+## Contributing
+
+Found an issue or want to add an example? Open a PR!
+
 ## License
 
 MIT License - feel free to use these examples in your projects.
